@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Application;
  * @link      https://github.com/appserver-io-psr/application
  * @link      http://www.appserver.io
  */
-class NamingDirectoryWrapperTest extends \PHPUnit_Framework_TestCase
+class ApplicationWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,7 +41,7 @@ class NamingDirectoryWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the ApplicationInterface
-        $stub = $this->getMock('\AppserverIo\Psr\Application\ApplicationInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Application\ApplicationInterface')->getMock();
 
         // Configure the stub
         $stub->expects($this->any())
